@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Administradora</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="login">
+
+<div class="login-box" id="login">
+
+<img src="logo.jpg" class="logo-admin">
+
+<h2>Skin Beauty HL</h2>
+
+<p>Acceso Administradora</p>
+
+<input type="text" id="usuario" placeholder="Usuario">
+
+<input type="password" id="clave" placeholder="Contraseña">
+
+<button onclick="login()">
+Ingresar
+</button>
+
+<p id="mensaje"></p>
+
+</div>
+
+<div class="panel" id="panel" style="display:none;">
+
+<h2>Panel de Administración</h2>
+
+<label>Servicio 1</label>
+<input type="file" id="file1" accept="image/*">
+
+<label>Servicio 2</label>
+<input type="file" id="file2">
+
+<label>Servicio 3</label>
+<input type="file" id="file3">
+
+<label>Servicio 4</label>
+<input type="file" id="file4">
+
+<label>Servicio 5</label>
+<input type="file" id="file5">
+
+<label>Servicio 6</label>
+<input type="file" id="file6">
+
+<label>Servicio 7</label>
+<input type="file" id="file7">
+
+<button onclick="guardar()">
+Guardar Cambios
+</button>
+
+<a href="index.html" class="volver">
+Volver a la Página
+</a>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
